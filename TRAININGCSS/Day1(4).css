@@ -1,0 +1,36 @@
+body { 
+    background-color: black;
+}
+
+h1 {
+    background-color: blueviolet;
+}
+
+.even{
+    background-color: aqua;
+    font-size:medium
+}
+
+.odd{ 
+    background-color: bisque;
+    font-size:larger
+}
+
+/* p#p3{ 
+
+    background-color: blue;
+}
+
+p#p4{
+    background-color: brown;
+} */
+/* p{ color: cadetblue;}
+div div p{color: crimson;} */
+/* 
+div>p{
+    color: deeppink;
+}
+
+h3#heading3{font-size: 80px;}
+
+div>p:nth-child(2){color: red} */
